@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "AI Writing Pro",
+    "description": "Generate blog posts, ads, and content using smart AI tools.",
+    "price": 29,
+    "period": "monthly",
+    "tag": "Popular",
+    "features": ["SEO writing", "Unlimited prompts", "Fast results"],
+    "icon": "/products/writing.png"
+  },
+  {
+    "id": 2,
+    "name": "Design Template Pack",
+    "description": "Ready-made design templates for business and social media.",
+    "price": 50,
+    "period": "one-time",
+    "tag": "New",
+    "features": ["500+ templates", "Editable design", "Modern UI"],
+    "icon": "/products/design-tool.png"
+  },
+  {
+    "id": 3,
+    "name": "Stock Photo Library",
+    "description": "High-quality stock photos for your projects.",
+    "price": 19,
+    "period": "monthly",
+    "tag": "Best Seller",
+    "features": ["HD images", "Commercial use", "Weekly updates"],
+    "icon": "/products/portfolio.png"
+  }
+]
